@@ -1,4 +1,4 @@
-# DESKPILOTC ARCHITECTURE
+# DESKPILOT ARCHITECTURE
 
 ## 1. Purpose
 
@@ -16,7 +16,9 @@ This document defines **how DeskPilotF should be engineered**.
 
 ---
 
-## 2. Primary Technology Stack
+## 2. Target Technology Stack
+
+For installed packages consult `pubspec.yaml`. The active multi-window controller and current limitations are described in [STATE.md](STATE.md). Cross-module behavior and acceptance cases are collected in [CORE.md](CORE.md).
 
 ### UI
 - **Flutter/Dart** with Material 3 + Custom Design Tokens
@@ -68,7 +70,7 @@ DeskPilotF must optimize for:
 - **Long-running stability** — Memory leak prevention, efficient state management
 - **Clean separation of concerns** — Layered architecture
 - **Strong testability** — Pure Dart domain logic, Riverpod for testable state
-- **Future mobile/web** — Shared Dart logic, platform-specific UI
+- **Future mobile/web** — Shared product contracts, platform-specific UI
 - **Incremental development** — Phase by phase, each verified
 
 ---
@@ -514,7 +516,7 @@ Desktop V1 should not implement cloud synchronization.
 
 Architecture must make future sync possible:
 - Local repositories sit behind stable interfaces
-- Sync engine replaces local repository layer
+- Sync engine reconciles remote changes through the local repository layer
 - Domain models unchanged
 - Future structure: `Local Database` → `Sync Engine` → `Remote API`
 
@@ -524,25 +526,7 @@ Do not mix future sync logic into UI or domain models prematurely.
 
 ## 18. Future Mobile and Web Integration
 
-Flutter/Dart is already designed for this:
-
-```
-Desktop: Flutter/Dart + Material 3
-Mobile:  Flutter/Dart (same codebase!)
-Web:     Flutter/Dart (same codebase!)
-```
-
-They share:
-- Domain models
-- Repository interfaces
-- Application services
-- Design tokens (with platform adaptations)
-- Product behavior definitions
-
-They differ in:
-- UI components (platform-specific adaptations)
-- Plugin usage (platform-specific)
-- Window management (mobile needs different approach)
+Desktop and mobile can share pure Dart domain logic where the mobile interaction model permits it. Web technology will be selected at the web milestone. TypeScript/React/Next.js and Flutter Web are candidates. All clients share versioned record and sync contracts. Window coordinates, device permissions and notification routing remain platform-specific.
 
 ---
 

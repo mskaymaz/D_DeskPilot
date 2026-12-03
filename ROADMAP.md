@@ -1,4 +1,4 @@
-# DESKPILOTC ROADMAP
+# DESKPILOT ROADMAP
 
 <!-- AI NOTE: This roadmap is structured for automated AI processing. Each phase should be checked sequentially, marking status symbols (✅, 🔍, ⚠️, ✏️, ❌) after verification. -->
 
@@ -13,188 +13,13 @@
 
 # MASTER ROADMAP
 
-## [x] Phase 0 — Flutter Project Foundation
+## Phases 0–4 — Desktop foundation, clock, date and battery
 
-**Goal:** Initialize the new DeskPilotF Flutter project on a clean foundation.
+The Flutter controller and three module windows are present. Module acceptance and known Windows issues are tracked in [TASK.md](TASK.md) and [STATE.md](STATE.md).
 
-### Tasks
+## Phase 5 — Layout System and Quick Actions
 
-- [x] C++/Qt codebase removed from repository
-- [x] Git remote updated to https://github.com/mskaymaz/D_DeskPilotF
-- [ ] Flutter project initialized (`flutter create .`)
-- [ ] `pubspec.yaml` configured with core dependencies
-- [ ] Window manager, tray manager, riverpod, drift configured
-- [ ] Minimal `lib/main.dart` with transparent window
-- [ ] Windows embedding configured and verified
-- [ ] `flutter run` verified
-- [ ] Commit and push verified project foundation
-
-### Completion Criteria
-
-- Project builds successfully from clean checkout
-- A transparent Flutter window launches
-- Core architecture structure exists
-
----
-
-## [x] Phase 1 — Design System and Desktop Window Foundation
-
-**Goal:** Establish design tokens, localization infrastructure, and window foundation.
-
-### Design System
-
-- [x] Color tokens (light/dark) — `lib/core/design_tokens/colors.dart`
-- [x] Typography tokens — `lib/core/design_tokens/typography.dart`
-- [x] Spacing tokens — `lib/core/design_tokens/spacing.dart`
-- [x] Radius tokens — `lib/core/design_tokens/radius.dart`
-- [x] Sizing tokens — `lib/core/design_tokens/sizing.dart`
-- [x] Z-layer tokens — `lib/core/design_tokens/z_layers.dart`
-- [x] Motion/animation tokens — `lib/core/design_tokens/motion.dart`
-- [x] Global scaling (75%–150%)
-- [x] High-DPI strategy
-- [x] Reusable base widgets
-- [x] Localization infrastructure (TR/EN)
-
-### Window Foundation
-
-- [ ] Frameless transparent desktop window
-- [ ] Always-on-top
-- [ ] Drag behavior
-- [ ] Position persistence
-- [ ] Multi-monitor detection
-- [ ] Grouped/free layout foundation
-- [ ] Stable focus/show/hide lifecycle
-
-### Completion Criteria
-
-- Desktop shell is visually clean and stable
-- Windows can be positioned and restored safely
-- Core visual tokens are centralized
-
----
-
-## [x] Phase 2 — Clock Module
-
-**Goal:** Rebuild the primary DeskPilot clock experience with premium visual quality.
-
-### Tasks
-
-- [x] Clock domain model (ClockSettings, ClockState, ClockFormat, ClockFontFamily)
-- [x] Time service (Timer-based IClockService implementation)
-- [x] 24-hour/12-hour format
-- [x] Optional seconds
-- [x] Independent seconds scaling
-- [x] Embedded fonts (Digital-7, Stencil, Technology, DS-Digital)
-- [x] Font selection, color, bold
-- [x] Independent clock scaling
-- [x] Stable rendering
-- [x] Grouped and free layout integration
-- [x] Persistent clock settings
-- [x] ClockProvider + ClockNotifier (Riverpod)
-- [x] ClockWindow UI
-- [x] ProviderScope integration
-
-### Completion Criteria
-
-- Clock displays live time in transparent window
-- All settings persist correctly
-
----
-
-## [x] Phase 3 — Date Module
-
-**Goal:** Implement complete Turkish-first date experience with Gregorian + Hijri display.
-
-### Tasks
-
-- [x] Date service — IDateService interface + Timer-based implementation
-- [x] Gregorian date (dotted, slash, ISO formats)
-- [x] Hijri date (intl ar_SA locale)
-- [x] Combined display
-- [x] Date ordering options (Gregorian-first/Hijri-first)
-- [x] Format choices
-- [x] Optional week number
-- [x] Font, color, bold settings
-- [x] Date visibility and scaling
-- [x] Persistent settings (DateSettings model)
-- [x] DateWindow UI
-- [x] Turkish locale correctness
-
-### Completion Criteria
-
-- Gregorian/Hijri presentation correct
-- All settings persist correctly
-
----
-
-## [x] Phase 4 — Battery Module
-
-**Goal:** Implement efficient battery status and alert foundations.
-
-### Tasks
-
-- [x] Platform-independent battery abstraction (IBatteryService)
-- [x] Windows battery implementation (WMI with -NoProfile)
-- [x] Percentage/status display
-- [x] Charging/plugged-in detection
-- [x] Battery icon (lightning SVG, right side)
-- [x] Font/color/bold settings
-- [x] Independent scaling
-- [x] Low-battery and full-charge thresholds
-- [x] Alert interval and sound
-- [x] Silent mode
-- [x] Efficient 30-second polling
-- [x] Grouped and free layout integration
-
-### Completion Criteria
-
-- Battery module works without excessive CPU usage
-- Alerts ready for unified notification system
-
----
-
-## [ ] Phase 5 — Layout System and Quick Actions
-
-### Completion Criteria
-
-- Battery module works without excessive CPU usage
-- Alerts ready for unified notification system
-
----
-
-## [ ] Phase 5 — Layout System and Quick Actions
-
-**Goal:** Complete the primary DeskPilot desktop interaction model.
-
-### Layout
-
-- [ ] Final grouped-layout behavior
-- [ ] Final free-layout behavior
-- [ ] Independent positioning
-- [ ] Position persistence
-- [ ] Lock/unlock
-- [ ] Inter-module spacing
-- [ ] Scale interactions
-- [ ] Multi-monitor verification
-
-### Quick Actions
-
-- [ ] Contextual Quick Actions component
-- [ ] Settings, Reminder, Todo actions
-- [ ] Content-aware positioning
-- [ ] Stable hover transition with bridge zone
-- [ ] Delayed hide (250ms)
-- [ ] Movement suppression
-- [ ] Independent icon sizing
-- [ ] Smooth animations
-- [ ] No flicker
-
-### Completion Criteria
-
-- Main desktop surface reaches polished daily-usable state
-- Layout behavior predictable after restart
-
----
+Deliver grouped and independent module placement, persistent coordinates per mode, monitor clamping, scale, spacing, layout lock and stable hover actions. Acceptance includes moving between monitors, reopening after a restart and crossing from a module into the action strip. See [CORE.md](CORE.md).
 
 ## [ ] Phase 6 — Settings System
 
@@ -416,7 +241,7 @@ These phases must not block Desktop V1.
 - [ ] Mobile-native alert actions
 
 ## Phase 18 — Web Client
-- **Reference:** Flutter/Dart web (same codebase!)
+- **Reference:** Evaluate TypeScript/React/Next.js and Flutter Web at the web milestone against the shared API contracts.
 - [ ] Web authentication, Todo/Reminder access
 - [ ] Responsive UI, PWA evaluation
 
@@ -427,28 +252,6 @@ These phases must not block Desktop V1.
 
 ---
 
-# CURRENT POSITION
+# Current position
 
-**Current phase:** Phase 4 — Battery Module ✅ COMPLETE
-
-**Completed so far:**
-- C++/Qt codebase removed
-- Git remote updated to https://github.com/mskaymaz/D_DeskPilotF
-- Flutter project structure created
-- pubspec.yaml configured with window_manager, flutter_localizations, intl, riverpod, flutter_riverpod, flutter_svg
-- lib/main.dart with ProviderScope, design tokens, localization, Clock + Date + Battery
-- Design tokens created (colors, typography, spacing, radius, sizing, z_layers, motion)
-- Localization infrastructure (TR/EN)
-- Clock Module: IClockService, Timer-based, ClockNotifier, ClockWindow
-- Date Module: IDateService, Timer-based, DateNotifier, DateWindow (Gregorian + Hijri)
-- Battery Module: IBatteryService, WMI-based implementation, BatteryNotifier, BatteryWindow (SVG lightning icon)
-- lightning_icon.svg in assets/images/
-- flutter_build windows --debug produces working desk_pilot_f.exe
-- Clock + Date + Battery displayed in transparent window
-- WMI battery percentage working with -NoProfile
-- Note: INSTALL.vcxproj fails — manually copy build\flutter_assets\* to build\windows\x64\runner\Debug\data\ after build
-
-**Immediate next step:**
-1. Run `flutter create .` to initialize Flutter embedding
-2. Run `flutter pub get`
-3. Verify `flutter run` launches transparent window
+Phase 5 is the next product milestone. [TASK.md](TASK.md) owns actionable checklists and [STATE.md](STATE.md) records observed implementation and verification gaps.

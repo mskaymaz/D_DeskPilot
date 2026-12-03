@@ -6,7 +6,7 @@ This document defines the product behavior and functional scope of DeskPilot as 
 
 The frozen Python application is a **behavioral and product reference**, not a source-code migration target.
 
-DeskPilotF must not mechanically translate Python/PyQt/PySide code into C++. Existing workarounds, widget-specific limitations, legacy structure, and accidental implementation details must not be carried forward unless they represent an intentional product requirement.
+DeskPilotF must not mechanically translate Python/PyQt/PySide code into Dart. Existing workarounds, widget-specific limitations, legacy structure, and accidental implementation details must not be carried forward unless they represent an intentional product requirement.
 
 This specification is the primary reference for **what DeskPilot is expected to do**. The technical architecture of DeskPilotF must be defined separately.
 
@@ -101,7 +101,7 @@ Required product behaviors include:
 - Ability to lock/unlock appropriate layout behavior.
 - Stable behavior during show/hide, focus changes, popup display, and topmost transitions.
 
-The C++/QML implementation should reproduce the intended user behavior without copying QWidget-specific implementation techniques.
+The Flutter implementation should reproduce the intended user behavior without copying QWidget-specific implementation techniques.
 
 ---
 
@@ -554,7 +554,7 @@ The new product target is:
 - No generic "developer tool" appearance.
 - No unnecessary visual clutter.
 
-The UI should be designed through a reusable QML component system and shared Design Tokens.
+The UI should be designed through a reusable Flutter widget system and shared Design Tokens.
 
 ---
 
@@ -701,7 +701,7 @@ Requirements:
 
 The new implementation must maintain clear separation between:
 
-- QML visual components.
+- Flutter widgets.
 - View models / presentation logic.
 - Application services.
 - Domain models.
@@ -710,9 +710,9 @@ The new implementation must maintain clear separation between:
 - Notification infrastructure.
 - Future synchronization.
 
-Business rules must not become embedded throughout QML files.
+Application services and domain models own business rules.
 
-QML should primarily render state, bind properties, animate presentation, and send user actions.
+Flutter widgets render provider state, animate presentation, and dispatch user actions.
 
 ---
 
@@ -772,8 +772,7 @@ For ChatGPT, Codex, Copilot, or other AI engineering agents:
 - Do not reinterpret settled product behavior without explicit user approval.
 - Do not mechanically port Python code.
 - Use the frozen Python repository only to clarify behavior or edge cases.
-- Prefer clean C++/Qt Quick/QML architecture.
-- Do not copy QWidget-specific workarounds into QML.
+- Follow the Flutter/Dart architecture and the behavior acceptance scenarios in [CORE.md](CORE.md).
 - Do not implement future sync/mobile/web phases during Desktop V1 unless explicitly requested.
 - Work incrementally and verify each stage.
 - Follow the repository's architecture and task documents.
