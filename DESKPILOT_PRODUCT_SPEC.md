@@ -52,7 +52,7 @@ The Python reference implementation was frozen when:
 - Turkish-first V1 stabilization was still in progress.
 - Mobile, sync, web, and global rollout were future work.
 
-The new DeskPilotF implementation starts from this known product state but may redesign internal architecture and UI implementation completely.
+The rebuild starts at Phase 0. The frozen product provides behavioral reference cases for the new implementation.
 
 ---
 
@@ -364,7 +364,7 @@ The Todo experience should:
 
 ## 12. Reminder System
 
-The reminder system existed at baseline level when the Python project was frozen and is the primary unfinished V1 product area to complete in DeskPilotF.
+The reminder system existed at baseline level when the Python project was frozen. DeskPilotF will implement the V1 reminder workflow from scratch.
 
 ### 12.1 Existing Baseline
 
@@ -760,7 +760,7 @@ The first major milestone is a professional Desktop V1 that reaches functional p
 
 The migration/rebuild should proceed incrementally, with each major module verified before the next is considered complete.
 
-The reminder system is considered the last major unfinished functional area inherited from the frozen Python reference and must be completed as part of reaching the intended Desktop V1.
+Desktop V1 acceptance includes the full reminder workflow described in section 12.
 
 ---
 

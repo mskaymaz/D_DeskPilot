@@ -13,11 +13,15 @@
 
 # MASTER ROADMAP
 
-## Phases 0–4 — Desktop foundation, clock, date and battery
+## Desktop foundation and modules
 
-The Flutter controller and three module windows are present. Module acceptance and known Windows issues are tracked in [TASK.md](TASK.md) and [STATE.md](STATE.md).
+- [ ] Phase 0 — Flutter project and Windows entry point
+- [ ] Phase 1 — Design system, localization and desktop window foundation
+- [ ] Phase 2 — Clock
+- [ ] Phase 3 — Gregorian and Hijri date
+- [ ] Phase 4 — Battery
 
-## Phase 5 — Layout System and Quick Actions
+## [ ] Phase 5 — Layout System and Quick Actions
 
 Deliver grouped and independent module placement, persistent coordinates per mode, monitor clamping, scale, spacing, layout lock and stable hover actions. Acceptance includes moving between monitors, reopening after a restart and crossing from a module into the action strip. See [CORE.md](CORE.md).
 
@@ -89,7 +93,7 @@ Deliver grouped and independent module placement, persistent coordinates per mod
 
 ## [ ] Phase 8 — Reminder V1 Completion
 
-**Goal:** Complete the primary unfinished functional area with Flutter.
+**Goal:** Implement the reminder workflow in Flutter.
 
 ### Core
 
@@ -254,4 +258,4 @@ These phases must not block Desktop V1.
 
 # Current position
 
-Phase 5 is the next product milestone. [TASK.md](TASK.md) owns actionable checklists and [STATE.md](STATE.md) records observed implementation and verification gaps.
+The rebuild starts at Phase 0. All implementation phases are pending. [TASK.md](TASK.md) owns actionable checklists and [STATE.md](STATE.md) records observed implementation and verification gaps.

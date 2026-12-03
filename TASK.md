@@ -12,11 +12,14 @@
 
 ---
 
-## Faz 0–4 · Flutter temeli ve kalan kabul işleri
+## Faz 0–4 · Sıfırdan geliştirme
 
-- [x] Windows giriş noktası, bağımsız saat/tarih/pil pencereleri, tasarım belirteçleri ve TR/EN yerelleştirme kaynakları mevcut.
-- [x] Saat, Miladi/Hicri tarih ve Windows WMI pil verisi için alan modelleri, servisler, sağlayıcılar ve ekranlar mevcut.
-- [ ] Temiz Windows derlemesi ve varlık kurulumu. Saat için 12/24 saat, saniye ölçeği, gömülü font seçimi, titreşimsiz görünüm ve yeniden açılışta tercihler doğrulanmalı.
+- [ ] Faz 0 — Flutter/Dart proje temelini ve Windows giriş noktasını oluştur. Temiz derleme ve varlık kurulumunu doğrula.
+- [ ] Faz 1 — Bağımsız modül pencerelerinin temelini, tasarım belirteçlerini ve yerelleştirme kaynaklarını oluştur.
+- [ ] Faz 2 — Saat modelini, servisini, sağlayıcısını ve ekranını geliştir.
+- [ ] Faz 3 — Miladi/Hicri tarih modelini, servisini, sağlayıcısını ve ekranını geliştir.
+- [ ] Faz 4 — Pil modelini, Windows veri servisini, sağlayıcısını ve ekranını geliştir.
+- [ ] Saat için 12/24 saat, saniye ölçeği, gömülü font seçimi, titreşimsiz görünüm ve yeniden açılışta tercihler doğrulanmalı.
 - [ ] Tarih sırası, noktalı/eğik/ISO biçimler, yıl sınırında ISO hafta numarası ve gün/dil değişiminde yeniden hesaplama doğrulanmalı.
 - [ ] Pil okumalarını tek uçuşla ve hedeflenen 30 saniye aralıkla çalıştır. Geçici hatadan kurtulmayı, değişmeyen durumu bastırmayı ve aboneliklerin kapanmasını doğrula.
 - [ ] Pil düşük/dolu eşikleri, ses, tekrar aralığı ve sessiz mod ayarlarını bildirim akışına bağla. Pil bulunmayan cihazı ayrıca doğrula.
@@ -282,4 +285,4 @@ Bu liste aktif Flutter istemcisine aittir. Eski sürümlerin senaryoları ve kay
 ---
 
 ## Immediate Next Task
-1. Proceed to Phase 5: Layout System and Quick Actions
+1. Faz 0 — Flutter/Dart proje temelini ve Windows giriş noktasını oluştur.

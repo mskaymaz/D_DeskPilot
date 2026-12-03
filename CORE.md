@@ -2,9 +2,9 @@
 
 DeskPilot, Windows masaüstünde saat, tarih ve pil bilgisinden görev, hatırlatıcı ve alarm işlemlerine erişim sağlayan yerel öncelikli bir uygulamadır. Etkin çalışma dalı `main`, uygulama giriş noktası `lib/main.dart` dosyasıdır. Ürün davranışının tam tanımı [ürün şartnamesinde](DESKPILOT_PRODUCT_SPEC.md), teknik tasarım [mimari belgede](ARCHITECTURE.md), teslim sırası [görev listesinde](TASK.md) bulunur.
 
-## Çalışan temel ve hedef mimari
+## Hedef mimari
 
-| Sorumluluk | Mevcut karşılık | Geliştirme ilkesi |
+| Sorumluluk | Planlanan karşılık | Geliştirme ilkesi |
 |---|---|---|
 | Süreç ve pencere ömrü | Gizli kontrolcü, `desktop_multi_window`, modül başına Flutter motoru | Açık pencereyi kimliğiyle bul. Göster/gizle sırasında servis ve zamanlayıcı çoğaltma. |
 | Sunum | `lib/presentation`, tasarım belirteçleri, TR/EN kaynakları | Eylemler uygulama katmanına gider. Ortak ölçek, yerel biçimler ve RTL her yüzeyde çalışmalı. |

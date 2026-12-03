@@ -73,9 +73,9 @@ Do not automatically scan the entire repository or all documentation at the star
 
 ## CURRENT PHASE
 
-**Phase 4 — Battery Module** ✅ COMPLETE
+**Phase 0 — Flutter project foundation (not started)**
 
-Next immediate task: Phase 5 — Layout System and Quick Actions.
+All implementation phases start unchecked. Track accepted work for the rebuild in `TASK.md`.
 
 ## Development Workflow
 
@@ -92,10 +92,7 @@ Commands and patches should be concise and fail-fast. When working interactively
 
 ## Immediate Next Steps
 
-1. Proceed to Phase 5: Layout System and Quick Actions
-2. Implement grouped and free layout
-3. Add window drag and position persistence
-4. Verify `flutter run` launches transparent window
+1. Start with Phase 0 in `TASK.md`.
 
 ## AI Agent Continuation Instruction
 
@@ -114,7 +111,7 @@ Continue from the current state. Do not restart architectural interpretation unl
 Communicate with the user in Turkish unless explicitly requested otherwise.
 
 ## Last Updated
-2026-09-17 — Phase 0: Flutter/Dart project established, C++/Qt removed.
+2026-12-03 — Implementation tracking reset for the new Flutter/Dart application.
 
 ## Ekosistem Telemetri & Dağıtım Kuralı (IST-013 / IST-016 / IST-017)
 - Uygulama güncelleme veya yeni sürüm yayınlama işlerinde kök dizindeki `ECO_TELEMETRY_GUIDE.md` (ve merkezi `D:\Code\istisare\istisareler\017-eco-sdk-istemci-entegrasyon-rehberi.md`) kuralları **zorunlu** olarak uygulanır.

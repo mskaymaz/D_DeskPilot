@@ -2,7 +2,9 @@
 
 ## Güncel durum · 3 Aralık 2026
 
-[DeskPilot deposunda](https://github.com/mskaymaz/D_DeskPilot) etkin istemci Flutter/Dart’tır. Faz 4 pil gösterimi son kayıtlı kilometre taşıdır. Faz 5 yerleşim ve hızlı eylemlerdir. Açık kabul maddeleri [TASK.md](TASK.md) içinde izlenir.
+DeskPilot sıfırdan geliştirilecek. Tüm uygulama fazları bekliyor. İlk iş Faz 0 kapsamında Flutter/Dart proje temelini ve Windows giriş noktasını oluşturmak. Görevler [TASK.md](TASK.md) içinde izlenir.
+
+## Önceki uygulamadan referans gözlemleri
 
 - `lib/main.dart` gizli kontrolcüden saat, tarih ve pil pencerelerini açar. Başlangıç konumları sabittir. Sürükleme işletim sistemine iletilir.
 - Saat, tarih ve pil için servis arayüzleri, platform uygulamaları ve Riverpod sağlayıcıları vardır. Renk seçimleri bellek içi sağlayıcılardadır.
@@ -25,14 +27,14 @@ Continue from the current state. Do not restart architectural interpretation unl
 
 Communicate with the user in Turkish unless explicitly requested otherwise.
 
-## Known Issues (2026-09-18, multi-window aşaması)
+## Önceki uygulamada gözlenen pencere sorunları (18 Eylül 2026)
 1. Renk seçim diyaloğu küçük modül pencerelerine sığmıyor: diyalog 260px, modül pencereleri 280-440px olduğu için renkler kırpılıyor. Çözüm adayı: diyalogu ayrı pencere olarak açmak veya modül penceresini geçici büyütmek.
 2. Modül metinlerinin altında sarı çizgi artefaktı: kodda sarı çizgi çizen widget yok (grep ile doğrulandı), çoklu örnek ihtimali elendi (tek process ile test edildi). Nedeni bilinmiyor, evde incelenecek.
 3. Modül pencerelerinde ince kenarlık/gölge kalıyor: `setAsFrameless` + `setHasShadow(false)` + `setResizable(false)` etkisiz.
 4. `window_manager` boyutlandırma çağrıları (`setSize`, `maximize`) etkisiz: pencere Flutter varsayılanı 1280x720'de takılı kalıyor. Bu yüzden tek-pencereli düzenden vazgeçilip `desktop_multi_window` mimarisine geçildi (her modül kendi çerçevesiz penceresi + gizli kontrolcü pencere).
 5. Sağ tık menüsüne "Uygulamadan çık" (`exit_app`) eklendi.
 
-## Kaynak incelemesinde görülen açıklar
+## Önceki kaynak incelemesinden kabul notları
 - Pil servisi saniyede bir PowerShell başlatıyor. Yavaş sorgular çakışabiliyor. İlk zaman aşımı veya istisna sonraki okumaları devre dışı bırakıyor.
 - Pil sağlayıcısı kurucuda ve başlangıçta iki kez abone oluyor. Kapanışta yalnızca son aboneliğe erişiliyor.
 - Tarih servisi her saniye yeni varsayılan ayar oluşturuyor. ISO hafta hesabı yıl sınırında doğrulanmalı.

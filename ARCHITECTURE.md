@@ -18,7 +18,7 @@ This document defines **how DeskPilotF should be engineered**.
 
 ## 2. Target Technology Stack
 
-For installed packages consult `pubspec.yaml`. The active multi-window controller and current limitations are described in [STATE.md](STATE.md). Cross-module behavior and acceptance cases are collected in [CORE.md](CORE.md).
+For installed packages consult `pubspec.yaml`. The rebuild status and observations from the previous multi-window implementation are described in [STATE.md](STATE.md). Cross-module behavior and acceptance cases are collected in [CORE.md](CORE.md).
 
 ### UI
 - **Flutter/Dart** with Material 3 + Custom Design Tokens

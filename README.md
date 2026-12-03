@@ -1,6 +1,6 @@
 ﻿# DeskPilot
 
-Windows için yerel öncelikli masaüstü üretkenlik uygulaması. Flutter/Dart istemcisi saat, Miladi/Hicri tarih ve pil modüllerini ayrı masaüstü pencerelerinde açar. Sıradaki ürün adımı grup/serbest yerleşim ve hızlı eylemlerdir.
+Windows için yerel öncelikli masaüstü üretkenlik uygulaması. Uygulama Faz 0’dan başlayarak Flutter/Dart ile sıfırdan geliştirilecek. Hedef, saat, Miladi/Hicri tarih ve pil modüllerini masaüstü pencerelerinde sunmaktır.
 
 | Belge | Yanıtladığı soru |
 |---|---|
